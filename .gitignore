@@ -1,0 +1,15 @@
+# Node/Vite
+node_modules/
+dist/
+.cache/
+*.log
+
+# Env/keys
+.env
+.env.*
+!.env.example
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
